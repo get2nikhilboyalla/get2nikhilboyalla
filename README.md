@@ -17,13 +17,13 @@
 
 | Project | What it shows | Stack |
 |---|---|---|
-| **[Graph Intelligence Platform](https://github.com/get2nikhilboyalla/graph-intelligence-platform)** <br><sub>🛠️ in progress</sub> | Strongly connected components on 60M+ edge graphs (Tarjan vs. Spark vs. Neo4j), graph-based recommendations, low-latency serving | Spark GraphFrames · Neo4j GDS · Python · FastAPI |
-| **[Streaming Lakehouse](https://github.com/get2nikhilboyalla/streaming-lakehouse)** <br><sub>📅 planned</sub> | CDC → Kafka → Flink → Apache Iceberg with exactly-once, late data and schema evolution | Kafka · Flink · Iceberg · Trino · Debezium |
-| **[Data Platform Quality](https://github.com/get2nikhilboyalla/data-platform-quality)** <br><sub>📅 planned</sub> | Orchestrated batch platform with data contracts, quality gates, lineage and cost observability | Dagster/Airflow · dbt · Great Expectations |
+| **Graph Intelligence Platform** <br><sub>🛠️ in progress</sub> | Strongly connected components on 60M+ edge graphs (Tarjan vs. Spark vs. Neo4j), graph-based recommendations, low-latency serving | Spark GraphFrames · Neo4j GDS · Python · FastAPI |
+| **Streaming Lakehouse** <br><sub>📅 planned</sub> | CDC → Kafka → Flink → Apache Iceberg with exactly-once, late data and schema evolution | Kafka · Flink · Iceberg · Trino · Debezium |
+| **Data Platform Quality** <br><sub>📅 planned</sub> | Orchestrated batch platform with data contracts, quality gates, lineage and cost observability | Dagster/Airflow · dbt · Great Expectations |
 
 ### 📚 Knowledge base
 
-- **[Data Engineering Handbook](https://github.com/get2nikhilboyalla/data-engineering-handbook)** — core topics explained from first principles, plus notes on foundational papers (MapReduce, Dremel, Pregel, Kafka, Dynamo).
+- **Data Engineering Handbook** <sub>(going public soon)</sub> — core topics explained from first principles, plus notes on foundational papers (MapReduce, Dremel, Pregel, Kafka, Dynamo).
 
 ### ✍️ Recent writing
 
