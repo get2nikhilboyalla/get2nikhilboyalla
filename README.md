@@ -23,11 +23,19 @@
 
 ### 🚀 Featured projects
 
-| Project | What it shows | Stack |
-|---|---|---|
-| **Graph Intelligence Platform** <br><sub>🛠️ in progress</sub> | Strongly connected components on 60M+ edge graphs (Tarjan vs. Spark vs. Neo4j), graph-based recommendations, low-latency serving | Spark GraphFrames · Neo4j GDS · Python · FastAPI |
-| **Streaming Lakehouse** <br><sub>📅 planned</sub> | CDC → Kafka → Flink → Apache Iceberg with exactly-once, late data and schema evolution | Kafka · Flink · Iceberg · Trino · Debezium |
-| **Data Platform Quality** <br><sub>📅 planned</sub> | Orchestrated batch platform with data contracts, quality gates, lineage and cost observability | Airflow/Dagster · dbt · Great Expectations |
+**NYC Mobility Data Platform:** three connected projects on New York City trip data, from raw files to a production ML model.
+
+| # | Project | What it shows | Stack |
+|---|---|---|---|
+| 1 | **NYC Mobility Lakehouse** <br><sub>🛠️ in progress</sub> | Ingesting years of messy NYC taxi trip records: schema drift, quarantine tables, quality rules, idempotent backfills | Spark · Delta Lake · Great Expectations · Airflow |
+| 2 | **NYC Mobility Analytics** <br><sub>📅 planned</sub> | Star-schema model of taxi, bike and subway travel joined with weather; tested dbt models and an interactive report | dbt · SQL · dimensional modeling · dashboard |
+| 3 | **NYC Demand Forecasting** <br><sub>📅 planned</sub> | Point-in-time-correct features, versioned training sets and a demand model per taxi zone with batch predictions | Python · Spark · MLflow |
+
+**Graph analytics**
+
+| # | Project | What it shows | Stack |
+|---|---|---|---|
+| 4 | **Graph Intelligence Platform** <br><sub>📅 planned</sub> | Strongly connected components on a 69M-edge graph (Tarjan vs. Spark vs. Neo4j) and graph-based recommendations | Spark GraphFrames · Neo4j GDS · FastAPI |
 
 ### 📚 Knowledge base
 
@@ -36,7 +44,7 @@
 ### ✍️ Recent writing
 
 <!-- Updated as articles go live on https://nikhilkumarreddyboyalla.substack.com -->
-- *Coming December 2026:* Finding strongly connected components in a 69M-edge graph — Tarjan vs. Spark vs. Neo4j
+- *Coming December 2026:* Cleaning years of messy NYC taxi data, and why bad records belong in quarantine, not the trash
 
 ### 🧰 Toolbox
 
@@ -46,7 +54,7 @@
 **Modeling:** Star & snowflake schemas · data warehousing · data lake / lakehouse architecture<br>
 **DevOps & Security:** Azure DevOps · CI/CD · Key Vault
 
-**Currently building with:** Neo4j · Spark GraphFrames · Kafka · Flink · Apache Iceberg · Trino
+**Currently building with:** dbt · Airflow · Great Expectations · MLflow · Neo4j · Spark GraphFrames
 
 ### 🎓 Education
 
