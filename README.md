@@ -7,7 +7,7 @@
 <p>
   <a href="https://get2nikhilboyalla.github.io"><img src="https://img.shields.io/badge/Website-get2nikhilboyalla.github.io-0A66C2?style=flat-square" alt="Website"></a>
   <a href="https://www.linkedin.com/in/nikhilkumarreddyboyalla"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <!-- Substack badge goes here once the publication is live (Task 3) -->
+  <a href="https://nikhilkumarreddyboyalla.substack.com"><img src="https://img.shields.io/badge/Substack-Writing-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
 ---
@@ -35,7 +35,7 @@
 
 ### ✍️ Recent writing
 
-<!-- Updated as articles go live on Substack -->
+<!-- Updated as articles go live on https://nikhilkumarreddyboyalla.substack.com -->
 - *Coming December 2026:* Finding strongly connected components in a 69M-edge graph — Tarjan vs. Spark vs. Neo4j
 
 ### 🧰 Toolbox
